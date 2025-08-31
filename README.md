@@ -87,6 +87,8 @@ A modern, high-performance Next.js web application to view and edit Claude Code 
 13. **Delete**: Click "Delete Selected" to remove messages (automatic backups)
 14. **Export**: Download conversations as JSONL (with/without summaries option)
 
+**IMP**: Restart of claude code cli is required for edits to be loaded.
+
 ## File Structure
 
 ```
@@ -138,17 +140,6 @@ The application reads from your Claude Code CLI data directory:
 `~/.claude/projects/`
 
 Each project contains JSONL files where each line is a JSON message object.
-
-## Technology Stack
-
-Built with modern web technologies for optimal performance:
-
-- **Next.js 14** - React framework with App Router and server-side API routes
-- **React 18** - Frontend UI with modern hooks and concurrent features  
-- **TypeScript** - Full type safety across frontend and backend
-- **Lucide React** - Beautiful, consistent icon system
-- **CSS3** - Glass-morphism design with animations and gradients
-- **Node.js File System** - High-performance JSONL parsing and manipulation
 
 ## Social & Credits
 
